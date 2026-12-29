@@ -1,0 +1,9 @@
+sample_id,shape,location,process_flag
+Cast-01,round_pinhole,surface_or_top,high_moisture
+Cast-02,jagged_cavity,thick_section,poor_feeding
+Cast-03,seam_or_line,thin_wall,low_temp
+Cast-04,large_smooth_cavity,internal_or_subsurface,poor_venting
+Cast-05,irregular_embedded,near_surface,weak_mold_sand
+Cast-06,jagged_crack,sharp_corner_or_junction,high_constraint
+Cast-07,unknown_mark,side_wall,
+Cast-08,round_pinhole,thick_section,high_moisture;poor_feeding
